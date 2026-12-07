@@ -57,6 +57,10 @@ echo "Enabling secret scanning non-provider patterns ..."
 
 "$SCRIPT_DIR/apply-secret-scanning-non-provider-patterns.sh"
 
+echo "Enabling secret scanning AI detection ..."
+
+"$SCRIPT_DIR/apply-secret-scanning-ai-detection.sh"
+
 echo "Applying code-quality required-status-checks ruleset ..."
 
 "$SCRIPT_DIR/apply-code-quality-ruleset.sh"

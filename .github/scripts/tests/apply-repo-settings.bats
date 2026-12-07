@@ -30,6 +30,10 @@ SCRIPT="$(cd "$(dirname "$BATS_TEST_FILENAME")/.." && pwd)/apply-repo-settings.s
   grep -q 'apply-secret-scanning-non-provider-patterns.sh' "$SCRIPT"
 }
 
+@test "script wires in secret_scanning_ai_detection enablement (issue #568)" {
+  grep -q 'apply-secret-scanning-ai-detection.sh' "$SCRIPT"
+}
+
 @test "script wires in code-quality ruleset application (issue #375)" {
   grep -q 'apply-code-quality-ruleset.sh' "$SCRIPT"
 }
