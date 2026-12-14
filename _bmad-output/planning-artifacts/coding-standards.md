@@ -691,7 +691,7 @@ Before marking a story as done:
 ## References
 
 - **[combsmith Org AGENTS.md](https://github.com/combsmith/.github/blob/main/AGENTS.md)** — Organization-wide engineering standards (TDD, SOLID, CLEAN, DRY, DDD, KISS, YAGNI, CI gates, BMAD)
-- **Agents.md** — Project-level coding standards (component organization, styling, accessibility, anti-patterns)
+- **AGENTS.md** — Project-level coding standards (component organization, styling, accessibility, anti-patterns)
 - **Architecture** — `_bmad-output/planning-artifacts/architecture.md`
 - **PRD** — `_bmad-output/planning-artifacts/prd.md`
 - **UX Design** — `_bmad-output/planning-artifacts/ux-design-specification.md`

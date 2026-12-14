@@ -21,7 +21,7 @@
 #
 # SEE ALSO:
 #   AGENTS.md                         — authoritative development standards for this repo
-#   .github/copilot-instructions.md   — always-on Copilot instructions (summary of AGENTS.md)
+#   .github/copilot-instructions.md   — always-on Copilot instructions (pointer to AGENTS.md)
 #   .github/instructions/             — path-scoped instruction files per language
 #
 # CONSTRAINTS (enforced by GitHub, documented at docs.github.com):
@@ -32,7 +32,7 @@
 #   • fetch-depth on checkout is always overridden by the agent — do not rely on it here
 #   • This file MUST be present on the default branch to take effect
 #
-# STACK: Go (backend) + React Native/Expo (mobile frontend) — see Agents.md
+# STACK: Go (backend) + React Native/Expo (mobile frontend) — see AGENTS.md
 # NOTE: The Go and Node.js stack blocks below stay commented until source lands
 #       at a stable path; enable and adapt them then per the adoption steps above.
 # ─────────────────────────────────────────────────────────────────────────────
