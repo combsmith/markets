@@ -8,7 +8,7 @@ This is the single source of agent instructions for this repository. `CLAUDE.md`
 
 ## Topic Docs
 
-- Read [docs/figma.md](docs/figma.md) before any Figma-driven UI change (Figma MCP flow, HTML → Gluestack mapping, asset handling).
+- Read [docs/figma.md](docs/figma.md) before any UI work (Figma MCP flow, HTML → Gluestack mapping, asset handling).
 - Read `_bmad-output/planning-artifacts/coding-standards.md` before applying a principle in detail (bounded contexts, aggregates, typed IDs, test strategy, coverage thresholds).
 
 ## Project Overview

@@ -1,10 +1,10 @@
 # Markets — Figma MCP Integration
 
-Read this before any Figma-driven UI change. It was moved word for word from the former `CLAUDE.md` so every agent harness sees it.
+Read this before any UI work. It was moved word for word from the former `CLAUDE.md` so every agent harness sees it.
 
 ## Figma MCP Integration Rules
 
-These rules define how to translate Figma inputs into code for this project and must be followed for every Figma-driven change.
+These rules define how to translate Figma inputs into code for this project and must be followed for all UI work.
 
 ### Figma File Reference
 
